@@ -58,7 +58,7 @@ Completed as part of the **ApexPlanet Data Analytics Internship**.
 5. Explore purchase frequency and customer lifetime value for deeper insights.
 
 ## Project Deliverables
-- `ApexPlanet_Task4_Sales_Storytelling.pptx` – Final presentation.
+- `ApexPlanet_Task4_Final_Presentation.pptx` – Final presentation.
 - `Hypothesis_Testing_Summary.md` – Statistical testing report.
 - Google Colab notebook (`.ipynb`) – Analysis and implementation.
 
